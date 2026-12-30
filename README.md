@@ -1,4 +1,4 @@
-# SuitAssigment
+# Suitmedia Assigment
 
 An Android Native application developed as part of a Mobile Developer Internship Technical Assignment.
 
